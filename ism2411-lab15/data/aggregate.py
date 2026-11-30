@@ -21,5 +21,14 @@ by_region = (df.groupby("region")["revenue"].sum().reset_index().sort_values('re
 import matplotlib.pyplot as plt
 plt.figure(figsize=(10, 5))
 plt.bar(by_region["region"],by_region["revenue"], color="#08a42c")
-plt.title("Total
+plt.title("Total Revenue by Region")
+
+
+
+monthly = df.groupby('month')['revenue'].sum().reset_index()
+plt.plot(monthly['month'], 
+         monthly['revenue'],
+         marker='o',
+         linewidth=2,
+         color='#60a5fa')
 
