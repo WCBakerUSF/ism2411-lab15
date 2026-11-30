@@ -15,3 +15,4 @@ by_region = df.groupby("region").agg({"revenue": "sum", "order_id": "count"}).re
 by_region["aov"] = by_region["revenue"] / by_region["order_id"]
 
 print(by_region.sort_values("aov", ascending=False))
+
