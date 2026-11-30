@@ -16,3 +16,10 @@ by_region["aov"] = by_region["revenue"] / by_region["order_id"]
 
 print(by_region.sort_values("aov", ascending=False))
 
+by_region = (df.groupby("region")["revenue"].sum().reset_index().sort_values('revenue', ascending=False))
+
+import matplotlib.pyplot as plt
+plt.figure(figsize=(10, 5))
+plt.bar(by_region["region"],by_region["revenue"], color="#08a42c")
+plt.title("Total
+
