@@ -6,6 +6,7 @@ print(df.head())
 
 print(df.groupby("region")["revenue"].sum().reset_index())
 
+# Exercise 2
 df["month"] = ["order_date"].dt.month
 
 print(df.info())
