@@ -1,3 +1,10 @@
+# Self Reflection Questions 
+# 1. The charts are simple and easy to understand, I am confident that only looking at either of them for 10 seconds would be enough time. 
+# 2. Q1: Top region’s revenue is $60000 and its percentage above the average region.
+# Q2: Peak month’s revenue is around $20000 in December and its percentage above average monthly revenue.
+# Q3: Mean and median order size, their percentage difference, and skewness with an interpretation.
+# 3. The formatting for the charts took some time to get down, with a few times the charts combining and building off the last into a conglomerate. Then there was also some issues in executing the file as things such as matplotlib and pandas needing to be manually imported. But other than that it was fairly straight forward.
+
 from pathlib import Path
 
 import matplotlib.pyplot as plt
